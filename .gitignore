@@ -26,6 +26,12 @@ Thumbs.db
 venv/
 backend/venv/
 
+# Superseded one-file backend prototype. The runnable API is backend/app/.
+backend/database.py
+backend/gemini_service.py
+backend/main.py
+backend/prompt.py
+
 # Secrets and local data
 .env
 backend/.env
