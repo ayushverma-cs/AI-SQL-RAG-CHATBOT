@@ -1,5 +1,6 @@
 # Python
 __pycache__/
+<<<<<<< HEAD
 *.pyc
 
 # Virtual Environment
@@ -19,3 +20,25 @@ vectorstore/
 # OS Files
 .DS_Store
 Thumbs.db
+=======
+*.py[cod]
+.venv/
+venv/
+backend/venv/
+
+# Secrets and local data
+.env
+backend/.env
+data/uploads/
+*.index
+*.pkl
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editors
+.vscode/
+.idea/
+>>>>>>> 5cf530e (Fix PDF ingestion and stabilize app setup)
